@@ -1,0 +1,9 @@
+[versions]
+quarkus = "3.26.1"
+annotations = "26.0.2"
+
+[libraries]
+# Used by internal plugins
+annotations = { group = "org.jetbrains", name = "annotations", version.ref = "annotations" }
+quarkus-bom = { module = "io.quarkus.platform:quarkus-bom", version.ref = "quarkus" }
+# --

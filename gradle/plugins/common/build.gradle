@@ -1,0 +1,20 @@
+plugins {
+    id 'java-gradle-plugin'
+}
+
+repositories {
+    gradlePluginPortal()
+}
+
+dependencies {
+    implementation 'com.github.vlsi.jandex:com.github.vlsi.jandex.gradle.plugin:2.0.0'
+}
+
+gradlePlugin {
+    plugins {
+        myPlugin {
+            id = 'quarkus-common'
+            implementationClass = 'io.github.mrempee.kaizen.gradle.quarkus.QuarkusCommonPlugin'
+        }
+    }
+}

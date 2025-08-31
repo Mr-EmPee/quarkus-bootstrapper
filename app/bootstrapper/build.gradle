@@ -1,0 +1,12 @@
+plugins {
+    id 'quarkus-common'
+    id 'io.quarkus'
+}
+
+dependencies {
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
